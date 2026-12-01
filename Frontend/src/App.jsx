@@ -5,7 +5,6 @@ import MonitorCard from "./components/MonitorCard.jsx";
 import AddMonitorModal from "./components/AddMonitorModal.jsx";
 import AnalyticsModal from "./components/AnalyticsModal.jsx";
 import AuthModal from "./components/AuthModal.jsx";
-import ServiceNoticeBanner from "./components/ServiceNoticeBanner.jsx";
 import { authAPI, monitorAPI, setAuthToken, getAuthToken } from "./services/api.js";
 import { Plus, Zap, Search } from "lucide-react";
 import { MotionDiv, variants } from "./motion";
@@ -230,9 +229,6 @@ export default function App() {
       />
 
       <main className="main-container">
-        {/* Service Advisory Notice */}
-        <ServiceNoticeBanner />
-
         {/* KPI Cards */}
         <KpiCards monitors={monitors} />
 
